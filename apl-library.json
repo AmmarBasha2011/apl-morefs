@@ -1,0 +1,20 @@
+{
+  "name": "morefs",
+  "package": "morefs",
+  "version": "1.0.0",
+  "title": "مكتبة morefs — مكتبة morefs للغة APL للغة APL",
+  "description": "مكتبة morefs للغة APL. كلمات عربية للغة APL تلف حزمة morefs.",
+  "entry": "morefs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "morefs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "morefs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-morefs"
+}
