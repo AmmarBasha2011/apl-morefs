@@ -3,7 +3,7 @@
  "package": "morefs",
  "version": "1.0.0",
  "title": "مكتبة morefs للغة APL",
- "description": "مكتبة morefs للغة APL. كلمات عربية للغة APL تلف حزمة morefs.",
+ "description": "أنظمة ملفات إضافية لـ fsspec بأسماء عربية: الملفات المحلية غير المتزامنة وتوقيعها.",
  "entry": "morefs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
